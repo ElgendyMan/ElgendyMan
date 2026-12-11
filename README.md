@@ -39,6 +39,8 @@
 ## Connect
 
 <p align="center">
+  <a href="https://my-portfolio-mu-puce-16.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mohamed%20elgendy-0f766e?logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://my-portfolio-mu-puce-16.vercel.app/api/content/cv/download"><img src="https://img.shields.io/badge/CV-PDF-b91c1c?logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
   <a href="https://linkedin.com/in/mohamedelgendy-pentester"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elgendy-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohamedelgende150@gmail.com"><img src="https://img.shields.io/badge/Email-mohamedelgende150%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
