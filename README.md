@@ -1,12 +1,14 @@
 <h1 align="center">Hi 👋 I'm Mohamed Elgendy</h1>
 
 <p align="center">
-  <b>Junior network security and SOC</b> · IT graduate (2025) · Menoufia, Egypt<br>
+  <b>Junior network security / SOC engineer</b> · IT graduate (2025) · Shebin El-Kom, Menoufia, Egypt<br>
+  BSc Information Technology, Delta Technological University — GPA 3.7, 1st in my class in year 3 and 2nd in year 4<br>
+  NTI Red Team Diploma, 540 hours at 94% · offensive security training at Cylert<br>
   I build security tooling in Python and TypeScript, and I work through PortSwigger's Web Security Academy labs.
 </p>
 
 <p align="center">
-  <a href="https://my-portfolio-mu-puce-16.vercel.app"><b>Live portfolio</b></a> · <a href="https://my-portfolio-mu-puce-16.vercel.app">my-portfolio-mu-puce-16.vercel.app</a>
+  <a href="https://my-portfolio-mu-puce-16.vercel.app"><b>Live portfolio</b></a> · <a href="https://my-portfolio-mu-puce-16.vercel.app/api/content/cv/download"><b>CV (PDF)</b></a> · <a href="https://www.linkedin.com/in/mohamedelgendy-pentester">LinkedIn</a>
 </p>
 
 <p align="center">Open to junior <b>network security</b>, <b>SOC</b> and <b>IT support</b> roles.</p>
