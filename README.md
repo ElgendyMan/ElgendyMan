@@ -1,6 +1,17 @@
-### Mohamed Elgendy
+<h1 align="center">Hi 👋 I'm Mohamed Elgendy</h1>
 
-IT graduate (network security), Menoufia, Egypt. Looking for junior network security, SOC or IT support roles. Hands-on background in penetration testing and red team labs.
+<p align="center">
+  <b>Junior network security and SOC</b> · IT graduate (2025) · Menoufia, Egypt<br>
+  I build security tooling in Python and TypeScript, and I work through PortSwigger's Web Security Academy labs.
+</p>
+
+<p align="center">
+  <a href="https://my-portfolio-mu-puce-16.vercel.app"><b>Live portfolio</b></a> · <a href="https://my-portfolio-mu-puce-16.vercel.app">my-portfolio-mu-puce-16.vercel.app</a>
+</p>
+
+<p align="center">Open to junior <b>network security</b>, <b>SOC</b> and <b>IT support</b> roles.</p>
+
+## What I've built
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -8,4 +19,24 @@ IT graduate (network security), Menoufia, Egypt. Looking for junior network secu
 | [skillforge](https://github.com/ElgendyMan/skillforge) | Hiring platform with hands-on technical assessments for candidates, companies and supervisors | React, tRPC, Drizzle, MySQL |
 | [egyptian-phishing-awareness-lab](https://github.com/ElgendyMan/egyptian-phishing-awareness-lab) | Arabic phishing awareness training with privacy-preserving team reports | React, tRPC, Drizzle |
 
-Contact: [LinkedIn](https://linkedin.com/in/mohamedelgendy-pentester) | mohamedelgende150@gmail.com
+## What I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,fastapi,mysql,linux,bash,git,github" alt="Python, TypeScript, JavaScript, React, Node.js, FastAPI, MySQL, Linux, Bash, Git, GitHub" />
+</p>
+
+## On GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElgendyMan&theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ElgendyMan&theme=github" alt="Languages used across my repositories" />
+  </picture>
+</p>
+
+## Connect
+
+<p align="center">
+  <a href="https://linkedin.com/in/mohamedelgendy-pentester"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Elgendy-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohamedelgende150@gmail.com"><img src="https://img.shields.io/badge/Email-mohamedelgende150%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
